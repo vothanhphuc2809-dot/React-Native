@@ -3,8 +3,8 @@
 
 ## 1. Thông tin sinh viên
 
-- Họ và tên: Rah Lan Thiên
-- Mã sinh viên: CDCNTT18A30
+- Họ và tên: Võ Thành Phúc
+- Mã sinh viên: CDCNTT18A22
 - Lớp: CD-CNT18A
 - Môn học: Lập trình React Native
 - Bài 3: Sử dụng API trong React Native
